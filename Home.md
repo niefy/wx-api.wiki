@@ -1,1 +1,1 @@
-请前往[wx-manage的wiki](https://github.com/niefy/wx-manage/wiki)
+项目文档：https://www.yuque.com/nifury/wx
